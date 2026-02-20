@@ -1,0 +1,23 @@
+{
+  "name": "js-assignments",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/gitauwilly1/js-assignments#readme",
+  "bugs": {
+    "url": "https://github.com/gitauwilly1/js-assignments/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gitauwilly1/js-assignments.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
